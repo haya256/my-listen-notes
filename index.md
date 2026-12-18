@@ -29,6 +29,7 @@ LISTEN本体の機能のほか、LISTENと一緒によく使う外部サービ�
 | [LISTEN以外で配信している番組をLISTENにつなぐ](docs/04-external-podcast.md) | 外部サービスで配信している番組をRSSでLISTENに登録し、オーナー認証して使う方法 |
 | [公開しない・一部だけに見せる音声のパターン](docs/05-hidden-audio.md) | 下書き・予約・フォロワー限定・有料・限定公開・非公開・掲載停止・rooomなど、広く公開しない音声の違いと使い分け |
 | [番組のURL(URL用の名前)を変える](docs/06-podcast-url.md) | 番組の「URL用の名前」の変え方と、変えたときに旧URL・RSS・エピソードのURLがどうなるか(リダイレクトされない) |
+| [LISTENスタジオ(京都)を借りる](docs/07-listen-studio.md) | LISTENスタジオ京都の場所・料金・できること・機材・申し込み方と、東京のスタジオ |
 
 <!-- toc:end -->
 

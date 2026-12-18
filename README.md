@@ -88,6 +88,7 @@ claude
 | `docs/04-external-podcast.md` | 外部サービスで配信している番組をRSSでLISTENに登録し、オーナー認証して使う方法 |
 | `docs/05-hidden-audio.md` | 下書き・予約・フォロワー限定・有料・限定公開・非公開・掲載停止・rooomなど、広く公開しない音声の違いと使い分け |
 | `docs/06-podcast-url.md` | 番組の「URL用の名前」の変え方と、変えたときに旧URL・RSS・エピソードのURLがどうなるか(リダイレクトされない) |
+| `docs/07-listen-studio.md` | LISTENスタジオ京都の場所・料金・できること・機材・申し込み方と、東京のスタジオ |
 
 <!-- toc:end -->
 
